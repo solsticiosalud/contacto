@@ -26,7 +26,7 @@ export function AboutSection() {
               <div className="relative overflow-hidden rounded-[1.75rem] border border-[#E8D5D0]/60 shadow-[0_12px_32px_-12px_rgba(93,81,72,0.12)]">
                 <img
                   src={aboutImage}
-                  alt="Mano de una madre acompañando suavemente la mano de su recién nacido sobre lino natural"
+                  alt="Ilustración artesanal de corazones en tonos verde salvia y beige sobre papel texturado"
                   className="aspect-[4/5] w-full object-cover object-center"
                   loading="lazy"
                 />

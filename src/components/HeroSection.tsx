@@ -72,7 +72,7 @@ export function HeroSection() {
               <div className="relative overflow-hidden rounded-[2rem] border-4 border-white bg-[#F5F0E8] shadow-[0_16px_40px_-16px_rgba(93,81,72,0.16)]">
                 <img
                   src={heroImage}
-                  alt="Madre sosteniendo con ternura a su bebé junto a una ventana con luz cálida y natural"
+                  alt="Ilustración cálida en tonos verde salvia y beige con la frase Día a día, paso a paso"
                   className="aspect-[3/4] w-full object-cover object-center"
                   loading="eager"
                   fetchPriority="high"
