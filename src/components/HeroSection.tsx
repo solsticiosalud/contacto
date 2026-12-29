@@ -37,8 +37,7 @@ export function HeroSection() {
             </h1>
 
             <p className="mx-auto mt-5 max-w-lg text-base leading-relaxed text-[#5D5148] sm:text-lg lg:mx-0">
-              Acompañando la maternidad, la lactancia y el bienestar de cada familia desde el amor,
-              el respeto y la confianza.
+              Salud integral, sexualidad y bienestar en cada etapa de la vida.
             </p>
 
             <div className="mt-8 flex flex-col items-stretch justify-center gap-3.5 sm:flex-row sm:items-center lg:justify-start">

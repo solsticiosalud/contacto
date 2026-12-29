@@ -9,7 +9,7 @@ export function FloatingWhatsApp() {
         href={CONTACT_INFO.whatsappUrl}
         target="_blank"
         rel="noopener noreferrer"
-        aria-label="Contactar a María Victoria Girard por WhatsApp"
+        aria-label="Contactar a Victoria Girard por WhatsApp"
         className="fixed right-6 bottom-6 z-40 hidden items-center gap-2.5 rounded-full bg-[#7D9275] px-5 py-3.5 text-sm font-semibold text-white shadow-[0_10px_28px_-6px_rgba(92,111,85,0.45)] transition-all duration-200 hover:-translate-y-0.5 hover:bg-[#5C6F55] hover:shadow-[0_14px_32px_-6px_rgba(92,111,85,0.55)] active:scale-[0.97] focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[#5C6F55] sm:inline-flex"
       >
         <MessageCircle className="h-5 w-5 shrink-0" aria-hidden="true" />

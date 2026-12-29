@@ -11,32 +11,33 @@ interface ServiceItem {
 
 const SERVICES: ServiceItem[] = [
   {
-    title: 'Puericultura',
+    title: 'Puericultura y lactancia',
     description:
-      'Acompañamiento y orientación durante el embarazo, nacimiento y primeros tiempos de crianza.',
+      'Acompañamiento durante el embarazo, la lactancia, el nacimiento y los primeros tiempos de crianza.',
     icon: Baby,
     accentBg: 'bg-[#E8D5D0]/45',
     accentIcon: 'text-[#5D5148]',
   },
   {
-    title: 'Lactancia materna',
+    title: 'Desarrollo infantil',
     description:
-      'Espacio de escucha y asesoramiento para acompañar los desafíos y dudas de la lactancia.',
+      'Seguimiento y evaluación del desarrollo. Orientación sobre crianza, alimentación y estimulación del desarrollo sensoriomotor.',
     icon: Heart,
     accentBg: 'bg-[#A8B8A0]/25',
     accentIcon: 'text-[#5C6F55]',
   },
   {
-    title: 'Salud general',
-    description: 'Atención y acompañamiento desde la medicina generalista.',
+    title: 'Salud sexual y reproductiva',
+    description:
+      'Sexualidad, anticoncepción, salud menstrual, embarazo y planificación reproductiva. Un espacio para consultar y tomar decisiones informadas.',
     icon: Stethoscope,
     accentBg: 'bg-[#F5F0E8]',
     accentIcon: 'text-[#7D9275]',
   },
   {
-    title: 'Acompañamiento a familias',
+    title: 'Salud integral',
     description:
-      'Un espacio de contención, información y confianza para transitar la maternidad y la crianza.',
+      'Atención médica en todas las etapas de la vida: infancia, adolescencia, adultez y personas mayores.',
     icon: Users,
     accentBg: 'bg-[#E8D5D0]/35',
     accentIcon: 'text-[#5C6F55]',

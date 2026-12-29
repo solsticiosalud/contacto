@@ -41,7 +41,7 @@ export function AboutSection() {
             </span>
 
             <h2 className="mt-2 font-serif text-2xl font-medium text-[#433932] sm:text-3xl lg:text-4xl">
-              Hola, soy María Victoria
+              Hola, soy Victoria
             </h2>
 
             <div className="my-5 flex justify-start">
@@ -50,12 +50,17 @@ export function AboutSection() {
 
             <div className="space-y-4 rounded-3xl border border-[#F5F0E8] bg-[#FAF8F3] p-6 shadow-2xs sm:p-8">
               <p className="text-base leading-relaxed text-[#5D5148] sm:text-lg">
-                Soy Médica Generalista y Puericultora. Acompaño a las familias en diferentes etapas
-                de la maternidad, brindando un espacio de escucha, orientación y cuidado.
+                Soy Médica especialista en Medicina General y Familiar, Puericultora, con formación
+                en adolescencia, desarrollo infantil, salud sexual y reproductiva.
               </p>
               <p className="text-base leading-relaxed text-[#5D5148] sm:text-lg">
-                Creo en la importancia de acompañar cada proceso con respeto, empatía y confianza,
-                entendiendo que cada familia tiene su propia historia y sus propios tiempos.
+                La Medicina General y Familiar aborda la salud en todas las etapas de la vida:
+                desde el nacimiento, infancia, adolescencia, la adultez y las personas mayores,
+                contemplando también los vínculos y los contextos.
+              </p>
+              <p className="text-base leading-relaxed text-[#5D5148] sm:text-lg">
+                Esta formación me permite ofrecer un espacio donde cada integrante de la familia
+                pueda acercarse con sus preguntas, inquietudes y necesidades.
               </p>
             </div>
           </div>
