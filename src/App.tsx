@@ -21,7 +21,7 @@ export function App() {
 
       <Header />
 
-      <main id="contenido-principal">
+      <main id="contenido-principal" className="relative z-10">
         <HeroSection />
         <AboutSection />
         <ServicesSection />

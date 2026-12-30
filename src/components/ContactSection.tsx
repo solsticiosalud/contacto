@@ -10,7 +10,7 @@ export function ContactSection() {
     <section
       id="contacto"
       ref={ref}
-      className="bg-white pt-16 pb-12 sm:pt-20 sm:pb-16 lg:pt-24"
+      className="bg-white/70 pt-16 pb-12 sm:pt-20 sm:pb-16 lg:pt-24"
     >
       <div
         className={`reveal mx-auto max-w-4xl px-4 sm:px-6 lg:px-8 ${isVisible ? 'is-visible' : ''}`}

@@ -7,7 +7,7 @@ export function HeroSection() {
   return (
     <section
       id="inicio"
-      className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F3] via-[#FAF8F3] to-[#F5F0E8]/70 pt-8 pb-14 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24"
+      className="relative overflow-hidden bg-gradient-to-b from-[#FAF8F3]/80 via-[#FAF8F3]/75 to-[#F5F0E8]/60 pt-8 pb-14 sm:pt-12 sm:pb-20 lg:pt-16 lg:pb-24"
     >
       {/* Subtle organic background shapes */}
       <div
